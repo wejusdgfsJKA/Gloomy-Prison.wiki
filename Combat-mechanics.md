@@ -1,3 +1,7 @@
+# Stamina
+
+Stamina is expended to perform certain actions and gradually regenerates. Running out of stamina will stagger you. An initial attack does not cost stamina, but successive combos, as well as feinting, do. 
+
 # Offense
 
 ## Basic attacks
@@ -24,7 +28,7 @@ An attack can be cancelled in the windup phase by hitting the cancel key (q?). A
 
 ## Blocking
 
-Weapons have a cone in which they will block the oppponent's attack. You need to be facing their weapon (not them) in order to block successfully. Both raising and holding block drains stamina. A kick will interrupt an opponent holding block.
+Weapons have a cone in which they will block the oppponent's attack. You need to be facing their weapon (not them) in order to block successfully. Both raising and holding block, as well as successfully blocking drain stamina. A kick will interrupt an opponent holding block, but will **NOT** interrupt an attacking opponent.
 
 ## Riposting
 
@@ -32,6 +36,14 @@ A riposte is performed by quickly starting an attack after successfully blocking
 
 It is possible to feint or cancel a successful riposte.
 
+## Counters
+
+A counter is performed by matching an opponent's attack from block and releasing it before the opponent's hit lands. 
+
+e.g. if an opponent is using an overhead attack against the player, the player can counter by making an overhead from block. The player's attack must begin after the opponent's attack is released but before it lands. It is not necessary to match an opponent's use of alternate attacks, only the base attack (slash, overhead, or stab).
+
+Successful counters negate the stamina and knockback effects of blocking. Counter attacks provide half a second of autoparry, from the start of the player's swing. Any incoming attacks to the front of the player will be automatically blocked without stamina loss. The autoparry window will be extended should any opponent's strike (of any type) land during the autoparry window. Counter attacks are also accelerated.
+
 ## Dodging
 
-Press A,S or D + Space to dodge in a direction.
+Press A,S or D + Space to dodge in a direction. Dodging costs stamina.
