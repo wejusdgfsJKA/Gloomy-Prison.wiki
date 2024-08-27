@@ -1,0 +1,1 @@
+Switching to the Chivalry 2 system (at least partially) will make things a lot easier. We cannot use animation events with blend trees, but we can with regular animations, which would clean up a lot of things.
