@@ -22,7 +22,7 @@ Comboing costs stamina. Blocked attacks cannot be comboed.
 
 ## Feints and cancels
 
-An attack can be cancelled in the windup phase by hitting the cancel key (q?). Alternatively, by inputting a different attack during the windup phase, you will switch to that respective attack, which will release faster. A feinted attack cannot be cancelled or feinted again. Jabs and kicks cannot be cancelled.
+An attack can be cancelled in the windup phase by hitting the cancel key (q?). This can also be done by blocking in the windup phase. Alternatively, by inputting a different attack during the windup phase, you will switch to that respective attack, which will release faster. A feinted attack cannot be cancelled or feinted again. Jabs and kicks cannot be cancelled.
 
 # Defense
 
