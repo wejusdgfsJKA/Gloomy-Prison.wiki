@@ -1,13 +1,6 @@
 # The AI need to be able to react to the player's actions.
 
-### They need to be able to
-* attack
-* feint
-* block
-* accel/decel
-* counter/riposte
-* kick
-* dodge
+They need to be able to do anything a player can, without cheating too much.
 
 ### They need to know
 * what kind of attack the player is performing, so they are able to counter it
@@ -17,3 +10,4 @@
 * attack type: light, lightAlt, overhead, thrust, jab, kick
 * if they can feint
 * if they are dodging
+* if they can cancel
