@@ -1,8 +1,10 @@
 # Stamina
 
-Stamina is expended to perform certain actions and gradually regenerates. Running out of stamina will stagger you. An initial attack does not cost stamina, but successive combos, as well as feinting, do. 
+Stamina is expended to perform certain actions and gradually regenerates. Running out of stamina will stagger you.
 
 # Offense
+
+An initial attack does not cost stamina, but combos, as well as feinting, do. 
 
 ## Basic attacks
 
@@ -16,7 +18,7 @@ Taking damage at any point during an attack will interrupt it.
 
 ## Combos
 
-Inputting an attack immediately after a first, unblocked attack will result in a combo, with the second attack skipping the windup phase.
+Inputting an attack during recovery will result in a combo if it is the same as the previous attack, with the second attack skipping the windup phase.
 
 Comboing costs stamina. Blocked attacks cannot be comboed.
 
@@ -38,9 +40,7 @@ It is possible to feint or cancel a successful riposte.
 
 ## Counters
 
-A counter is performed by matching an opponent's attack from block and releasing it before the opponent's hit lands. 
-
-e.g. if an opponent is using an overhead attack against the player, the player can counter by making an overhead from block. The player's attack must begin after the opponent's attack is released but before it lands. It is not necessary to match an opponent's use of alternate attacks, only the base attack (slash, overhead, or stab).
+A counter is performed if you get hit by an attack while winding up a matching attack. It is not necessary to match an opponent's use of alternate attacks, only the base attack (slash, overhead, or stab).
 
 Successful counters negate the stamina and knockback effects of blocking. Counter attacks provide half a second of autoparry, from the start of the player's swing. Any incoming attacks to the front of the player will be automatically blocked without stamina loss. The autoparry window will be extended should any opponent's strike (of any type) land during the autoparry window. Counter attacks are also accelerated.
 
