@@ -1,1 +1,1 @@
-Dave goes and beats up da baddies.
+Dave (Crusader) goes with Monday (Vestal), American (HighwayMan) and Chad (Leper) and beats up da baddies.
