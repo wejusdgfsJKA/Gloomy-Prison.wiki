@@ -1,6 +1,6 @@
 * *Combat*
 
-# Blocking and dodging
+*Blocking and dodging*
 
  - weapons have a cone in which regular blocking will block strikes, and a smaller cone in which they will block thrusts (shields have the same angle for both situations) 
 
@@ -12,7 +12,7 @@
 
  - dodging works like in VT2: [https://vermintide2.fandom.com/wiki/Dodge](https://vermintide2.fandom.com/wiki/Dodge)
 
-# Attacking
+*Attacking*
 
  - every attack begins with the windup phase; in this phase you can morph between strikes and stabs, and can adjust the angle of your attack; attacks can be delayed by holding down the attack key or cancelled by blocking
 
@@ -20,6 +20,6 @@
 
  - certain attacks can only be blocked with shields (think of the Rat Ogre’s slams), characters without shields will have to dodge them
 
-# Death
+*Death*
 
  - on death, a player goes to hell and needs to fight through a gauntlet of enemies to escape; there is a limited amount of time the whole party can be in hell simultaneously; if the time exceeds this => mission failure (if someone exits hell, all is good and the timer will reset, its only job is to make it so the whole party cannot stay in hell indefinitely)
