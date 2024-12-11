@@ -1,5 +1,3 @@
-# Combat
-
 * Blocking and dodging
 
 weapons have a cone in which regular blocking will block strikes, and a smaller cone in which they will block thrusts (shields have the same angle for both situations) 
