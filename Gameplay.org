@@ -10,7 +10,7 @@
 
  - you cannot attack while blocking
 
- - dodging works like in VT2: [https://vermintide2.fandom.com/wiki/Dodge](https://vermintide2.fandom.com/wiki/Dodge)
+ - dodging works like in VT2
 
 *Attacking*
 
