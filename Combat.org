@@ -10,7 +10,7 @@
 
  - *riposte into bash?
 
- - *strikes deal more stamina damage?
+ - *strikes deal more stamina/armor damage?
 
  - *jabs?
 
