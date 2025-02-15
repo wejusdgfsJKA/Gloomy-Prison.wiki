@@ -2,11 +2,19 @@
 
 *Attacking*
 
- - every attack begins with the windup phase; in this phase you can morph between strikes and stabs, and can adjust the angle of your attack; attacks can be delayed by holding down the attack key or cancelled by blocking
+ - every attack begins with the windup phase; in this phase you can morph between strikes, stabs or bashes
+
+ - attacks can be delayed by holding down the attack key or cancelled by blocking
 
  - you can push (replaced with a shield bash if a shield is equipped); deals heavy stamina damage; shield bashing deals more stamina damage and a bit of physical damage; neither of these can be parried (they can still be blocked)
 
  - certain attacks can only be blocked with shields (think of the Rat Ogre’s slams), characters without shields will have to dodge them
+
+ - *riposte into bash?
+
+ - *strikes deal more stamina damage?
+
+ - *jabs?
 
 *Blocking and dodging*
 
