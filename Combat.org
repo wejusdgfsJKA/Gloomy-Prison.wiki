@@ -1,6 +1,4 @@
-* *Combat*
-
-*Attacking*
+* *Attacking*
 
  - every attack begins with the windup phase; in this phase you can morph between strikes, stabs or bashes
 
@@ -16,7 +14,7 @@
 
  - *jabs?
 
-*Blocking and dodging*
+* *Blocking and dodging*
 
  - weapons have a cone in which regular blocking will block strikes, and a smaller cone in which they will block thrusts (shields have the same angle for both situations) 
 
@@ -28,6 +26,6 @@
 
  - dodging works like in VT2
 
-*Death*
+* *Death*
 
  - on death, a player goes to hell and needs to fight through a gauntlet of enemies to escape; there is a limited amount of time the whole party can be in hell simultaneously; if the time exceeds this => mission failure (if someone exits hell, all is good and the timer will reset, its only job is to make it so the whole party cannot stay in hell indefinitely)
